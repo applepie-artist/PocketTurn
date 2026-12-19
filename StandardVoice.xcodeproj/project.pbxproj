@@ -1,0 +1,355 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02C369CEFC3B722EF7E57199 /* QwenSpeech.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35DA5EB59675EBF3CCA547E0 /* QwenSpeech.swift */; };
+		2098FA7604716E7BADA65610 /* custom-read.js in Resources */ = {isa = PBXBuildFile; fileRef = C5786B9CF57976C12A70BD3D /* custom-read.js */; };
+		22FD6E4F758C08EEA538D2E5 /* manual-read.js in Resources */ = {isa = PBXBuildFile; fileRef = 260AC1AF5E876699749FDB4E /* manual-read.js */; };
+		316601B93B5AEA2D836A7B46 /* PauseDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F6FB6C857C2081EAD9172B4 /* PauseDetector.swift */; };
+		383718CB6F42DE88FB67402F /* InterruptionDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = C02593562E59A369A02E136A /* InterruptionDetector.swift */; };
+		4F1D324ECB8108320A266735 /* capture.js in Resources */ = {isa = PBXBuildFile; fileRef = 9AA1B91898542B1E87A340F3 /* capture.js */; };
+		50EB8B1E6C5A4BFE3B8A3E11 /* Main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 562EFD1E6C8B518159C8060E /* Main.swift */; };
+		66EEF44473A687118C10D6D2 /* Silero.mlpackage in Sources */ = {isa = PBXBuildFile; fileRef = 98EF810D96525C6486DF247B /* Silero.mlpackage */; };
+		6B9ED8689D6C154109C25C5E /* loop.js in Resources */ = {isa = PBXBuildFile; fileRef = 65E2842E34C1DFEB487D5BA8 /* loop.js */; };
+		7B5327C42A3B1C339B6936FB /* page.js in Resources */ = {isa = PBXBuildFile; fileRef = 5E4FC256CDB3CDE5FB6EF951 /* page.js */; };
+		9031C183E16EA67581A491D3 /* Silero-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = A44743F52FB02C053C8250C0 /* Silero-LICENSE.txt */; };
+		96F7A89D346DF6AB5DBA0F18 /* Companion-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 49FE327D674BA72549090C44 /* Companion-LICENSE.txt */; };
+		A3FBCBED437BBF8687141E62 /* QwenVoiceSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED2B1EA00EC251EA4B193624 /* QwenVoiceSettings.swift */; };
+		CA4AC2581F629F751106508E /* read-aloud.js in Resources */ = {isa = PBXBuildFile; fileRef = A061B6657A223C1430E91D0E /* read-aloud.js */; };
+		CE97D7B4E149C36FCC606B05 /* Audio.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEC2ACAC182B9EF793B9FE52 /* Audio.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		260AC1AF5E876699749FDB4E /* manual-read.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "manual-read.js"; sourceTree = "<group>"; };
+		35DA5EB59675EBF3CCA547E0 /* QwenSpeech.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QwenSpeech.swift; sourceTree = "<group>"; };
+		3AE1DE4FFB6D8EC767AB0C6B /* StandardVoice.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = StandardVoice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		49FE327D674BA72549090C44 /* Companion-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Companion-LICENSE.txt"; sourceTree = "<group>"; };
+		562EFD1E6C8B518159C8060E /* Main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Main.swift; sourceTree = "<group>"; };
+		5E4FC256CDB3CDE5FB6EF951 /* page.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = page.js; sourceTree = "<group>"; };
+		65E2842E34C1DFEB487D5BA8 /* loop.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = loop.js; sourceTree = "<group>"; };
+		8F6FB6C857C2081EAD9172B4 /* PauseDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PauseDetector.swift; sourceTree = "<group>"; };
+		98EF810D96525C6486DF247B /* Silero.mlpackage */ = {isa = PBXFileReference; path = Silero.mlpackage; sourceTree = "<group>"; };
+		9AA1B91898542B1E87A340F3 /* capture.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = capture.js; sourceTree = "<group>"; };
+		A061B6657A223C1430E91D0E /* read-aloud.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "read-aloud.js"; sourceTree = "<group>"; };
+		A44743F52FB02C053C8250C0 /* Silero-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Silero-LICENSE.txt"; sourceTree = "<group>"; };
+		C02593562E59A369A02E136A /* InterruptionDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterruptionDetector.swift; sourceTree = "<group>"; };
+		C5786B9CF57976C12A70BD3D /* custom-read.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "custom-read.js"; sourceTree = "<group>"; };
+		DEC2ACAC182B9EF793B9FE52 /* Audio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Audio.swift; sourceTree = "<group>"; };
+		ED2B1EA00EC251EA4B193624 /* QwenVoiceSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QwenVoiceSettings.swift; sourceTree = "<group>"; };
+		FF25C54A67AC13615DD8702E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		259773E0F5BFECADD8B42BF1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3AE1DE4FFB6D8EC767AB0C6B /* StandardVoice.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BE777AC238C2921253B55477 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DEC2ACAC182B9EF793B9FE52 /* Audio.swift */,
+				9AA1B91898542B1E87A340F3 /* capture.js */,
+				49FE327D674BA72549090C44 /* Companion-LICENSE.txt */,
+				C5786B9CF57976C12A70BD3D /* custom-read.js */,
+				FF25C54A67AC13615DD8702E /* Info.plist */,
+				C02593562E59A369A02E136A /* InterruptionDetector.swift */,
+				65E2842E34C1DFEB487D5BA8 /* loop.js */,
+				562EFD1E6C8B518159C8060E /* Main.swift */,
+				260AC1AF5E876699749FDB4E /* manual-read.js */,
+				5E4FC256CDB3CDE5FB6EF951 /* page.js */,
+				8F6FB6C857C2081EAD9172B4 /* PauseDetector.swift */,
+				35DA5EB59675EBF3CCA547E0 /* QwenSpeech.swift */,
+				ED2B1EA00EC251EA4B193624 /* QwenVoiceSettings.swift */,
+				A061B6657A223C1430E91D0E /* read-aloud.js */,
+				A44743F52FB02C053C8250C0 /* Silero-LICENSE.txt */,
+				98EF810D96525C6486DF247B /* Silero.mlpackage */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		FD1977FD5BD2DEA247396849 = {
+			isa = PBXGroup;
+			children = (
+				BE777AC238C2921253B55477 /* App */,
+				259773E0F5BFECADD8B42BF1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F11E085B1E4BB6BD0CC71FF7 /* StandardVoice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B6E12CD9EB3AB2AC2CA13E64 /* Build configuration list for PBXNativeTarget "StandardVoice" */;
+			buildPhases = (
+				8AAB974ABF9852749D5BC1B4 /* Sources */,
+				767E621B4F83BB299689956C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StandardVoice;
+			packageProductDependencies = (
+			);
+			productName = StandardVoice;
+			productReference = 3AE1DE4FFB6D8EC767AB0C6B /* StandardVoice.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D52DB703E8A6DD976EA09D45 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F11E085B1E4BB6BD0CC71FF7 = {
+					};
+				};
+			};
+			buildConfigurationList = 1952183763E8FA02A47B6A33 /* Build configuration list for PBXProject "StandardVoice" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FD1977FD5BD2DEA247396849;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 259773E0F5BFECADD8B42BF1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F11E085B1E4BB6BD0CC71FF7 /* StandardVoice */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		767E621B4F83BB299689956C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96F7A89D346DF6AB5DBA0F18 /* Companion-LICENSE.txt in Resources */,
+				9031C183E16EA67581A491D3 /* Silero-LICENSE.txt in Resources */,
+				4F1D324ECB8108320A266735 /* capture.js in Resources */,
+				2098FA7604716E7BADA65610 /* custom-read.js in Resources */,
+				6B9ED8689D6C154109C25C5E /* loop.js in Resources */,
+				22FD6E4F758C08EEA538D2E5 /* manual-read.js in Resources */,
+				7B5327C42A3B1C339B6936FB /* page.js in Resources */,
+				CA4AC2581F629F751106508E /* read-aloud.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8AAB974ABF9852749D5BC1B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE97D7B4E149C36FCC606B05 /* Audio.swift in Sources */,
+				383718CB6F42DE88FB67402F /* InterruptionDetector.swift in Sources */,
+				50EB8B1E6C5A4BFE3B8A3E11 /* Main.swift in Sources */,
+				316601B93B5AEA2D836A7B46 /* PauseDetector.swift in Sources */,
+				02C369CEFC3B722EF7E57199 /* QwenSpeech.swift in Sources */,
+				A3FBCBED437BBF8687141E62 /* QwenVoiceSettings.swift in Sources */,
+				66EEF44473A687118C10D6D2 /* Silero.mlpackage in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9709B5D9C1978F0B5082C858 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B1E02BC59815F474218410E9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COREML_CODEGEN_LANGUAGE = Swift;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.pocketturn;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E7FB13B6C4F20893131DE55C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				COREML_CODEGEN_LANGUAGE = Swift;
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.pocketturn;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F6B6310AE240F1FB72C5B57E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1952183763E8FA02A47B6A33 /* Build configuration list for PBXProject "StandardVoice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F6B6310AE240F1FB72C5B57E /* Debug */,
+				9709B5D9C1978F0B5082C858 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6E12CD9EB3AB2AC2CA13E64 /* Build configuration list for PBXNativeTarget "StandardVoice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7FB13B6C4F20893131DE55C /* Debug */,
+				B1E02BC59815F474218410E9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D52DB703E8A6DD976EA09D45 /* Project object */;
+}

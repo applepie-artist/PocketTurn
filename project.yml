@@ -1,0 +1,20 @@
+name: StandardVoice
+targets:
+  StandardVoice:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - App
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.example.pocketturn
+      SWIFT_VERSION: "5.0"
+      COREML_CODEGEN_LANGUAGE: Swift
+      TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: PocketTurn
+        NSMicrophoneUsageDescription: 使用 ChatGPT 听写并在前台和锁屏时检测说话停顿。
+        UIBackgroundModes: [audio]
+        UILaunchScreen: {}
